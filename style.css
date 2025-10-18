@@ -1,0 +1,9 @@
+/* Text Gradient CSS */
+.text-gradient {
+  color: #babc86;
+  background-image: linear-gradient(45deg, #babc86 , #829cab 50%, #d9172c 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
